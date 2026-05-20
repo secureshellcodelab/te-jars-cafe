@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Jars Cafe | Kuwait's Top-Rated Specialty Coffee</title>
+    <meta name="description" content="Rated 5.0 on Google. Visit The Jars Cafe in Kuwait for exceptional specialty coffee, delicious desserts, and a premium dine-in experience perfect for groups.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        espresso: '#3b2520',
+                        terracotta: '#c96a51',
+                        charcoal: '#222222',
+                        cream: '#f9f8f6'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-charcoal bg-cream antialiased selection:bg-terracotta selection:text-white">
+
+    <!-- Floating WhatsApp Widget -->
+    <a href="#" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform z-50 flex items-center justify-center" aria-label="WhatsApp Us">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+
+    <!-- Navbar -->
+    <nav class="absolute top-0 w-full z-40 py-6 px-8 flex justify-between items-center text-white">
+        <div class="text-2xl font-serif font-semibold tracking-wider">THE JARS CAFE</div>
+        <a href="#" class="hidden md:inline-block border border-white px-6 py-2 rounded-full hover:bg-white hover:text-charcoal transition">Contact Us</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center text-center px-6">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=2000&auto=format&fit=crop" alt="Pouring Specialty Coffee" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-charcoal/60"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl mt-16">
+            <h1 class="text-5xl md:text-7xl font-serif text-white mb-6 leading-tight">Exceptional Specialty Coffee.<br><span class="italic text-terracotta">Unforgettable Gatherings.</span></h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 font-light max-w-2xl mx-auto">Rated 5.0 by Kuwait’s coffee lovers. Experience masterfully brewed coffee and artisanal desserts in a space designed for connection.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#" class="bg-terracotta text-white px-8 py-4 rounded-full font-semibold hover:bg-[#b05a43] transition">📍 Get Directions</a>
+                <a href="#" class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-charcoal transition">💬 WhatsApp Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trust Strip -->
+    <section class="bg-white py-8 border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16 text-center">
+            <div class="flex items-center gap-3">
+                <span class="text-3xl font-serif font-bold text-espresso">5.0</span>
+                <div class="flex text-yellow-400 text-xl">★★★★★</div>
+            </div>
+            <div class="h-12 w-px bg-gray-300 hidden md:block"></div>
+            <p class="font-medium text-lg">23 Verified Google Reviews</p>
+            <div class="h-12 w-px bg-gray-300 hidden md:block"></div>
+            <p class="font-medium text-lg text-terracotta">100% 5-Star Satisfaction</p>
+        </div>
+    </section>
+
+    <!-- Key Services -->
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-serif font-bold text-espresso mb-4">Crafted for Perfection</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Premium quality, from the first drop to the last crumb, in a space built for everyone.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-10">
+            <!-- Service 1 -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-2xl mb-6 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800&auto=format&fit=crop" alt="Specialty Coffee" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" />
+                </div>
+                <h3 class="text-2xl font-serif font-semibold mb-3">Specialty Coffee</h3>
+                <p class="text-gray-600 leading-relaxed">Masterfully roasted and precision-brewed. From rich espressos to smooth pour-overs, we serve the finest beans in Kuwait.</p>
+            </div>
+            <!-- Service 2 -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-2xl mb-6 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=800&auto=format&fit=crop" alt="Artisanal Desserts" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" />
+                </div>
+                <h3 class="text-2xl font-serif font-semibold mb-3">Artisanal Desserts</h3>
+                <p class="text-gray-600 leading-relaxed">The perfect pairing for your brew. Freshly crafted, highly rated, and undeniably delicious to satisfy your sweet cravings.</p>
+            </div>
+            <!-- Service 3 -->
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-2xl mb-6 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=800&auto=format&fit=crop" alt="Group Dine-in" class="w-full h-72 object-cover group-hover:scale-105 transition duration-500" />
+                </div>
+                <h3 class="text-2xl font-serif font-semibold mb-3">Group Dine-In Experience</h3>
+                <p class="text-gray-600 leading-relaxed">Spacious, welcoming seating designed specifically for groups, meetings, and relaxing catch-ups with friends.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Reviews -->
+    <section class="bg-espresso text-white py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif mb-4">What Kuwait is Saying</h2>
+                <p class="text-gray-300">Don't just take our word for it. Here is what our community experiences.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 p-8 rounded-2xl border border-white/20 backdrop-blur-sm">
+                    <div class="text-yellow-400 mb-4 text-lg">★★★★★</div>
+                    <p class="font-serif text-xl italic mb-6">"One of the best cafes in Kuwait specially in speciality coffee."</p>
+                    <p class="text-sm text-gray-300 font-semibold">— Ali Dashti (Local Guide)</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-2xl border border-white/20 backdrop-blur-sm">
+                    <div class="text-yellow-400 mb-4 text-lg">★★★★★</div>
+                    <p class="font-serif text-xl italic mb-6">"Amazing Coffee & perfect for groups. And I would absolutely recommend for those who like species coffee."</p>
+                    <p class="text-sm text-gray-300 font-semibold">— Karim Mahmoud</p>
+                </div>
+                <div class="bg-white/10 p-8 rounded-2xl border border-white/20 backdrop-blur-sm">
+                    <div class="text-yellow-400 mb-4 text-lg">★★★★★</div>
+                    <p class="font-serif text-xl italic mb-6">"Coffee quality 👌🏼 , delicious desserts 👌🏼. A premium dine in experience."</p>
+                    <p class="text-sm text-gray-300 font-semibold">— Ali Chraq</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-24 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+        <div class="w-full md:w-1/2">
+            <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?q=80&w=1000&auto=format&fit=crop" alt="Cafe Atmosphere" class="rounded-3xl shadow-2xl" />
+        </div>
+        <div class="w-full md:w-1/2">
+            <h2 class="text-4xl font-serif font-bold text-espresso mb-6">More Than Just a Drink</h2>
+            <p class="text-gray-600 mb-6 text-lg leading-relaxed">At The Jars Cafe, we believe coffee is an experience meant to be shared. Located in the heart of Kuwait, we’ve built a space dedicated to the art of specialty coffee and the joy of community.</p>
+            <p class="text-gray-600 mb-8 text-lg leading-relaxed">Whether you're here for a meticulous pour-over, a decadent dessert, or a lively hangout with friends, our 5-star hospitality ensures every single visit is exceptional.</p>
+            <div class="grid grid-cols-2 gap-6 pt-6 border-t border-gray-200">
+                <div>
+                    <h4 class="text-3xl font-bold text-terracotta mb-1">KWD 1-5</h4>
+                    <p class="text-sm text-gray-500 font-semibold uppercase tracking-wide">Accessible Luxury</p>
+                </div>
+                <div>
+                    <h4 class="text-3xl font-bold text-terracotta mb-1">100%</h4>
+                    <p class="text-sm text-gray-500 font-semibold uppercase tracking-wide">5-Star Food & Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="bg-white py-24 px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-serif font-bold text-espresso">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="space-y-4">
+                <details class="group bg-cream p-6 rounded-xl cursor-pointer">
+                    <summary class="font-semibold text-lg list-none flex justify-between items-center">
+                        Do you serve specialty coffee?
+                        <span class="transition group-open:rotate-180">↓</span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 leading-relaxed">Yes, we pride ourselves on serving some of the highest-quality specialty coffee in Kuwait, prepared by expert baristas using precision techniques.</p>
+                </details>
+                <details class="group bg-cream p-6 rounded-xl cursor-pointer">
+                    <summary class="font-semibold text-lg list-none flex justify-between items-center">
+                        Are you able to accommodate large groups?
+                        <span class="transition group-open:rotate-180">↓</span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 leading-relaxed">Absolutely. Our cafe is highly rated for being "perfect for groups" with spacious, comfortable dine-in seating designed for connection.</p>
+                </details>
+                <details class="group bg-cream p-6 rounded-xl cursor-pointer">
+                    <summary class="font-semibold text-lg list-none flex justify-between items-center">
+                        Do you serve food?
+                        <span class="transition group-open:rotate-180">↓</span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 leading-relaxed">Yes! Alongside our coffee, we offer a selection of delicious, highly-rated artisanal desserts.</p>
+                </details>
+                <details class="group bg-cream p-6 rounded-xl cursor-pointer">
+                    <summary class="font-semibold text-lg list-none flex justify-between items-center">
+                        What is the average price range?
+                        <span class="transition group-open:rotate-180">↓</span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 leading-relaxed">Our menu is premium yet accessible, typically ranging from KWD 1–5 per person.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA & Footer -->
+    <footer class="bg-charcoal text-white pt-24 pb-12 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-5xl font-serif mb-6">Ready for Kuwait’s Best Coffee?</h2>
+            <p class="text-gray-400 mb-10 text-lg">Table for your group? Message us to secure your spot today.</p>
+            <a href="#" class="inline-block bg-terracotta text-white px-10 py-5 rounded-full font-bold text-lg hover:bg-white hover:text-terracotta shadow-xl hover:-translate-y-1 transition duration-300">
+                💬 WhatsApp Us Now
+            </a>
+            
+            <div class="mt-24 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 The Jars Cafe. All rights reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="https://sites.google.com/view/thejarscafe/contact-us" class="hover:text-white transition">Google Site</a>
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
